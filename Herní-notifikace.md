@@ -31,7 +31,7 @@ Příkaz, který zobrazí všechny hry k danému datu. Datum může jít rok naz
 
 ## Formát příkazu
 `!sb game to <datum>`
-* <datum> - pište bez `<>`. Je možné datum zadat pouze ve formátech `05.07.2022`, `5.7.2022`, `5-7-2022` nebo `05-07-2022`.
+* `<datum>` - pište bez `<>`. Je možné datum zadat pouze ve formátech `05.07.2022`, `5.7.2022`, `5-7-2022` nebo `05-07-2022`.
 
 ## Práva
 Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
