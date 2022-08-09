@@ -24,5 +24,17 @@ Stránka je responzivní, to v praxi znamená, že si ji můžete otevřít na j
 * Webová stránka - webová stránka, je-li dostupná, která může obsahovat až 256 znaků.
 
 # Zobrazení her k datu
+Příkaz, který zobrazí všechny hry k danému datu. Datum může jít rok nazpět od dne napsání příkazu až dva roky dopředu.
+
+## Příklad příkazu
+![image](https://user-images.githubusercontent.com/47360939/183622367-e0f538e2-5a51-42b8-893e-15b5ef2e6fd0.png)
+
+## Formát příkazu
+`!sb game to <datum>`
+* <datum> - pište bez `<>`. Je možné datum zadat pouze ve formátech `05.07.2022`, `5.7.2022`, `5-7-2022` nebo `05-07-2022`.
+
+## Práva
+Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
+
 # Zobrazení všech her
 # Zobrazení specifické hry
