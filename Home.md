@@ -2,9 +2,9 @@
 * Automatizované odpovědi bota
 * [Herní notifikace](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace)
   * [Vytváření her](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#vytv%C3%A1%C5%99en%C3%AD-her)
-  * Zobrazení her k datu
-  * Zobrazení všech her
-  * Zobrazení specifické hry
+  * [Zobrazení her k datu](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-her-k-datu)
+  * [Zobrazení všech her](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-v%C5%A1ech-her)
+  * [Zobrazení specifické hry](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-specifick%C3%A9-hry)
 * Administrace týmů
   * Vytváření týmů
   * Zobrazení všech týmů
