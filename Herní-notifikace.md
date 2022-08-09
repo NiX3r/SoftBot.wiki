@@ -52,3 +52,15 @@ Příkaz, který zobrazí všechny hry - nikoliv virtuální kalendář, tedy ka
 Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
 
 # Zobrazení specifické hry
+Příkaz, který zobrazí specifickou hru vybranou podle jejího ID, které můžete nalézt přes příkaz [zobrazení všech her](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-v%C5%A1ech-her). Jedná se o příkaz, jehož správná odpověď není automatická odpověď.
+
+## Příklad příkazu
+![image](https://user-images.githubusercontent.com/47360939/183635091-1e06e370-dd2e-4acb-8628-48a76f042b5e.png)
+
+## Formát příkazu
+`!sb game show <id>`
+### Proměnné
+- `<id>` - pište bez `<>`. ID dané hry.
+
+## Práva
+Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
