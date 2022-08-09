@@ -24,7 +24,7 @@ Stránka je responzivní, to v praxi znamená, že si ji můžete otevřít na j
 * Webová stránka - webová stránka, je-li dostupná, která může obsahovat až 256 znaků.
 
 # Zobrazení her k datu
-Příkaz, který zobrazí všechny hry k danému datu. Datum může jít rok nazpět od dne napsání příkazu až dva roky dopředu.
+Příkaz, který zobrazí všechny hry k danému datu. Datum může jít rok nazpět od dne napsání příkazu až dva roky dopředu. Všechny Discord boti jsou omezeni stejným počtem znaků jako uživatelé, a tak v případě, že je akcí mnoho nebo je zadáno příliš velké datum dochází k zapsání největšího možného počtu a zprávou na konci `A další, které se nevešli do jedné zprávy ...`
 
 ## Příklad příkazu
 ![image](https://user-images.githubusercontent.com/47360939/183622367-e0f538e2-5a51-42b8-893e-15b5ef2e6fd0.png)
@@ -38,4 +38,17 @@ Příkaz, který zobrazí všechny hry k danému datu. Datum může jít rok naz
 Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
 
 # Zobrazení všech her
+Příkaz, který zobrazí všechny hry - nikoliv virtuální kalendář, tedy každá hra tam je pouze jednou i v případě jejího opakování. Hry se zobrazují po stránkách při počtu 10 her na stránku.
+
+## Příklad příkazu
+![image](https://user-images.githubusercontent.com/47360939/183634264-49967180-e36e-4ded-8b6b-9fd4f594e93b.png)
+
+## Formát příkazu
+`!sb game list <strana>`
+### Proměnné
+- `<strana>` - piště bez `<>`. Zadejte stránku od 1 do n (maximální počet stran se Vám vždy napíše v automatické odpovědi)
+
+## Práva
+Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
+
 # Zobrazení specifické hry
