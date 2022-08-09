@@ -31,6 +31,7 @@ Příkaz, který zobrazí všechny hry k danému datu. Datum může jít rok naz
 
 ## Formát příkazu
 `!sb game to <datum>`
+### Proměnné
 * `<datum>` - pište bez `<>`. Je možné datum zadat pouze ve formátech `05.07.2022`, `5.7.2022`, `5-7-2022` nebo `05-07-2022`.
 
 ## Práva
