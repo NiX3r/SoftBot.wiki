@@ -1,4 +1,3 @@
-# Úvod
 * FAQ
 * Herní notifikace
   * Vytváření her
