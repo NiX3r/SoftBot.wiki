@@ -1,4 +1,4 @@
-* FAQ
+* [FAQ](https://github.com/NiX3r/SoftBot/wiki/FAQ)
 * Herní notifikace
   * Vytváření her
   * Zobrazení her k datu
