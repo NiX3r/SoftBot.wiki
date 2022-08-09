@@ -1,7 +1,5 @@
-# SoftBot
-Discord bot pro české a slovenské komunity.
-
-## Úvod
+# Úvod
+* FAQ
 * Herní notifikace
   * Vytváření her
   * Zobrazení her k datu
@@ -37,4 +35,3 @@ Discord bot pro české a slovenské komunity.
   * Reddit příspěvek
   * Pozvání bota
   * Vývojový tým
-* FAQ
