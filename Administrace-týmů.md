@@ -1,4 +1,4 @@
-Systém, který umožňuje administraci týmů. Ve verzi 1.0.0-beta lze pouze vytvářet týmy, procházet jejich instance a získávat podrobné informace o jednotlivých týmech. Jedna z automatických funkcní je počet členů, který lze nastavit [tímto]() příkazem. V novějších verzích je v plánu vytvořit týmové neveřejné statistiky jako absence na akcích, KD statistika, rank systém a další.
+Systém, který umožňuje administraci týmů. Ve verzi 1.0.0-beta lze pouze vytvářet týmy, procházet jejich instance a získávat podrobné informace o jednotlivých týmech. Jedna z automatických funkcní je počet členů, který lze nastavit [tímto]() příkazem. V novějších verzích je v plánu vytvořit týmové neveřejné statistiky jako absence na akcích, KD statistika, rank systém a další Všechny týmy musí být potvrzeny členem admin týmu SoftBota, aby nedocházelo k zaspamování a vytváření nesmyslů. Jakékoliv úpravy ve týmu, ať už přidání nebo úprava se nahrají do paměti bota až další den, kvůli zachování nízkému zatěžování databáze a všech třetích stran.
 
 # Vytváření týmů
 Založení týmu lze přes stránku [zde](https://softbot.ncodes.eu/team/)
