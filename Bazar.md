@@ -39,7 +39,7 @@ Příkaz, který zobrazí všechny nabídky. Nabídky se zobrazují po stránká
 Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
 
 ## Zobrazení specifické nabídky
-Příkaz, který zobrazí specifickou nabídku vybranou podle jejího ID, které můžete nalézt přes příkaz [zobrazení všech nabídek](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-v%C5%A1ech-her). Jedná se o příkaz, jehož správná odpověď není [automatická odpověď](https://github.com/NiX3r/SoftBot/wiki/Automatizovan%C3%A9-odpov%C4%9Bdi-bota).
+Příkaz, který zobrazí specifickou nabídku vybranou podle jejího ID, které můžete nalézt přes příkaz [zobrazení všech nabídek](https://github.com/NiX3r/SoftBot/wiki/Bazar#zobrazen%C3%AD-v%C5%A1ech-nab%C3%ADdek). Jedná se o příkaz, jehož správná odpověď není [automatická odpověď](https://github.com/NiX3r/SoftBot/wiki/Automatizovan%C3%A9-odpov%C4%9Bdi-bota).
 
 ### Příklad příkazu
 ![image](https://user-images.githubusercontent.com/47360939/184007280-87fc5c5f-8f31-45cb-812c-852437a0e422.png)
