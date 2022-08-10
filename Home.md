@@ -10,13 +10,14 @@
   * [Zobrazení všech týmů](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF#zobrazen%C3%AD-v%C5%A1ech-t%C3%BDm%C5%AF)
   * [Zobrazení specifického týmu](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF#zobrazen%C3%AD-specifick%C3%A9ho-t%C3%BDmu)
   * [Nastavení týmové role](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF#nastaven%C3%AD-t%C3%BDmov%C3%A9-role)
-* Bazar
-  * Nabídky
-    * Zobrazení všech nabídek
-    * Zobrazení specifické nabídky
-  * Poptávky
-    * Zobrazení všech poptávek
-    * Zobrazení specifické poptávky
+* [Bazar](https://github.com/NiX3r/SoftBot/wiki/Bazar)
+  * [Vytváření nabídky/poptávky](https://github.com/NiX3r/SoftBot/wiki/Bazar#vytv%C3%A1%C5%99en%C3%AD-nab%C3%ADdkypopt%C3%A1vky)
+  * [Nabídky](https://github.com/NiX3r/SoftBot/wiki/Bazar#nab%C3%ADdky)
+    * [Zobrazení všech nabídek](https://github.com/NiX3r/SoftBot/wiki/Bazar#zobrazen%C3%AD-v%C5%A1ech-nab%C3%ADdek)
+    * [Zobrazení specifické nabídky](https://github.com/NiX3r/SoftBot/wiki/Bazar#zobrazen%C3%AD-specifick%C3%A9-nab%C3%ADdky)
+  * [Poptávky](https://github.com/NiX3r/SoftBot/wiki/Bazar#popt%C3%A1vky)
+    * [Zobrazení všech poptávek](https://github.com/NiX3r/SoftBot/wiki/Bazar#zobrazen%C3%AD-v%C5%A1ech-popt%C3%A1vek)
+    * [Zobrazení specifické poptávky](https://github.com/NiX3r/SoftBot/wiki/Bazar#zobrazen%C3%AD-specifick%C3%A9-nab%C3%ADdky-1)
 * Administrátorské příkazy serveru
   * Nastavení upozorňovacího kanálu
 * Administrátorské příkazy SoftBota
