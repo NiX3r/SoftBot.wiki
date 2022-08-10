@@ -21,7 +21,47 @@ Stránka je responzivní, to v praxi znamená, že si ji můžete otevřít na j
 * Webová stránka - webová stránka, je-li dostupná, která může obsahovat až 256 znaků.
 * Discord server ID - Discord server ID, hodnota, kterou lze najít [takto](https://github.com/NiX3r/SoftBot/wiki/HowTo#jak-naj%C3%ADt-discord-server-id). Tato hodnota není povinná, ale doporučujeme ji vyplnit, jelikož právě i díky ní je možné automaticky vypočítat počet členů.
 
-
 # Zobrazení všech týmů
+Příkaz, který zobrazí všechny týmy. Týmy se zobrazují po stránkách při počtu 10 her na stránku.
+
+## Příklad příkazu
+![image](https://user-images.githubusercontent.com/47360939/183975530-a0df9c27-6bf8-4dee-8bb6-52935d67e439.png)
+
+## Formát příkazu
+`!sb team list <index>`
+
+### Proměnné
+* `<strana>` - piště bez `<>`. Zadejte stránku od 1 do n (maximální počet stran se Vám vždy napíše v automatické odpovědi)
+
+## Práva
+Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
+
 # Zobrazení specifického týmu
+Příkaz, který zobrazí specifický tým vybraný podle jeho ID, které můžete nalézt přes příkaz [zobrazení všech týmů](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF#zobrazen%C3%AD-v%C5%A1ech-t%C3%BDm%C5%AF). Jedná se o příkaz, jehož správná odpověď není [automatická odpověď](https://github.com/NiX3r/SoftBot/wiki/Automatizovan%C3%A9-odpov%C4%9Bdi-bota).
+
+## Příklad příkazu
+![image](https://user-images.githubusercontent.com/47360939/183977005-2e8a9304-de28-472b-bec8-f4ba991cb0c7.png)
+
+## Formát příkazu
+`!sb team show <id>`
+
+### Proměnné
+* `<id>` - pište bez `<>`. ID dané hry.
+
+## Práva
+Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
+
 # Nastavení týmové role
+Příkaz. který nastaví roli týmu. Slouží pro automatické čítání počtu členů, které se načítá vždy jednou denně po restartu bota. Administrátor serveru přiřadí uživateli nastavenou roli v případě, že je uživatel člen týmu. Jedná se o příkaz, jehož správná odpověď je [automatická odpověď](https://github.com/NiX3r/SoftBot/wiki/Automatizovan%C3%A9-odpov%C4%9Bdi-bota).
+
+## Příklad příkazu
+![image](https://user-images.githubusercontent.com/47360939/183981146-caad9492-2214-41aa-abfc-506c896e02f2.png)
+
+## Formát příkazu
+`!sb channel <označení role>`
+
+### Proměnné
+* `<označení role>` - pište bez `<>`. [Označení role](https://github.com/NiX3r/SoftBot/wiki/HowTo#ozna%C4%8Den%C3%AD-discord-role--u%C5%BEivatele).
+
+## Práva
+Povolení k tomuto příkazu mají pouze majitel a uživatelé s právem "Administrátor" Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
