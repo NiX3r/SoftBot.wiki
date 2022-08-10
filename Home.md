@@ -18,8 +18,8 @@
   * [Poptávky](https://github.com/NiX3r/SoftBot/wiki/Bazar#popt%C3%A1vky)
     * [Zobrazení všech poptávek](https://github.com/NiX3r/SoftBot/wiki/Bazar#zobrazen%C3%AD-v%C5%A1ech-popt%C3%A1vek)
     * [Zobrazení specifické poptávky](https://github.com/NiX3r/SoftBot/wiki/Bazar#zobrazen%C3%AD-specifick%C3%A9-nab%C3%ADdky-1)
-* Administrátorské příkazy serveru
-  * Nastavení upozorňovacího kanálu
+* [Administrátorské příkazy serveru](https://github.com/NiX3r/SoftBot/wiki/Administr%C3%A1torsk%C3%A9-p%C5%99%C3%ADkazy-serveru)
+  * [Nastavení upozorňovacího kanálu](https://github.com/NiX3r/SoftBot/wiki/Administr%C3%A1torsk%C3%A9-p%C5%99%C3%ADkazy-serveru#nastaven%C3%AD-upozor%C5%88ovac%C3%ADho-kan%C3%A1lu)
 * Administrátorské příkazy SoftBota
   * Zabanování uživatele
   * Odbanování uživatele
