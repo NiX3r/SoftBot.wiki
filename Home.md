@@ -1,5 +1,5 @@
 * [FAQ](https://github.com/NiX3r/SoftBot/wiki/FAQ)
-* Automatizované odpovědi bota
+* [Automatizované odpovědi bota](https://github.com/NiX3r/SoftBot/wiki/Automatizovan%C3%A9-odpov%C4%9Bdi-bota)
 * [Herní notifikace](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace)
   * [Vytváření her](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#vytv%C3%A1%C5%99en%C3%AD-her)
   * [Zobrazení her k datu](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-her-k-datu)
