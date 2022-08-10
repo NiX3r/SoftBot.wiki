@@ -30,8 +30,9 @@
     * Odbanování serveru
   * Ohlašovací systém
   * Administrace uživatelských dat
-* Ostatní příkazy
-  * Nápověda
-  * Reddit příspěvek
-  * Pozvání bota
-  * Vývojový tým
+* [Ostatní příkazy](https://github.com/NiX3r/SoftBot/wiki/Ostatn%C3%AD-p%C5%99%C3%ADkazy)
+  * [Nápověda](https://github.com/NiX3r/SoftBot/wiki/Ostatn%C3%AD-p%C5%99%C3%ADkazy#n%C3%A1pov%C4%9Bda)
+  * [Reddit příspěvek](https://github.com/NiX3r/SoftBot/wiki/Ostatn%C3%AD-p%C5%99%C3%ADkazy#reddit-p%C5%99%C3%ADsp%C4%9Bvek)
+  * [Pozvání bota](https://github.com/NiX3r/SoftBot/wiki/Ostatn%C3%AD-p%C5%99%C3%ADkazy#pozv%C3%A1n%C3%AD-bota)
+  * [Vývojový tým](https://github.com/NiX3r/SoftBot/wiki/Ostatn%C3%AD-p%C5%99%C3%ADkazy#v%C3%BDvojov%C3%BD-t%C3%BDm)
+  * [Sponzoři](https://github.com/NiX3r/SoftBot/wiki/Ostatn%C3%AD-p%C5%99%C3%ADkazy#sponzo%C5%99i)
