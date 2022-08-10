@@ -5,10 +5,11 @@
   * [Zobrazení her k datu](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-her-k-datu)
   * [Zobrazení všech her](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-v%C5%A1ech-her)
   * [Zobrazení specifické hry](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-specifick%C3%A9-hry)
-* Administrace týmů
-  * Vytváření týmů
-  * Zobrazení všech týmů
-  * Zobrazení specifického týmu
+* [Administrace týmů](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF)
+  * [Vytváření týmů](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF#vytv%C3%A1%C5%99en%C3%AD-t%C3%BDm%C5%AF)
+  * [Zobrazení všech týmů](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF#zobrazen%C3%AD-v%C5%A1ech-t%C3%BDm%C5%AF)
+  * [Zobrazení specifického týmu](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF#zobrazen%C3%AD-specifick%C3%A9ho-t%C3%BDmu)
+  * [Nastavení týmové role](https://github.com/NiX3r/SoftBot/wiki/Administrace-t%C3%BDm%C5%AF#nastaven%C3%AD-t%C3%BDmov%C3%A9-role)
 * Bazar
   * Nabídky
     * Zobrazení všech nabídek
@@ -18,7 +19,6 @@
     * Zobrazení specifické poptávky
 * Administrátorské příkazy serveru
   * Nastavení upozorňovacího kanálu
-  * Nastavení týmové role
 * Administrátorské příkazy SoftBota
   * Zabanování uživatele
   * Odbanování uživatele
