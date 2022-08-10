@@ -70,7 +70,7 @@ Příkaz, který zobrazí všechny poptávky. Poptávky se zobrazují po stránk
 Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
 
 ## Zobrazení specifické nabídky
-Příkaz, který zobrazí specifickou poptávku vybranou podle jejího ID, které můžete nalézt přes příkaz [zobrazení všech poptávek](https://github.com/NiX3r/SoftBot/wiki/Hern%C3%AD-notifikace#zobrazen%C3%AD-v%C5%A1ech-her). Jedná se o příkaz, jehož správná odpověď není [automatická odpověď](https://github.com/NiX3r/SoftBot/wiki/Automatizovan%C3%A9-odpov%C4%9Bdi-bota).
+Příkaz, který zobrazí specifickou poptávku vybranou podle jejího ID, které můžete nalézt přes příkaz [zobrazení všech poptávek](https://github.com/NiX3r/SoftBot/wiki/Bazar#zobrazen%C3%AD-v%C5%A1ech-popt%C3%A1vek). Jedná se o příkaz, jehož správná odpověď není [automatická odpověď](https://github.com/NiX3r/SoftBot/wiki/Automatizovan%C3%A9-odpov%C4%9Bdi-bota).
 
 ### Příklad příkazu
 ![image](https://user-images.githubusercontent.com/47360939/184008275-1b9232ad-e7dd-4ccf-9ddb-fdba88d0540a.png)
