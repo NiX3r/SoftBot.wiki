@@ -8,6 +8,7 @@ Založení hry lze přes stránku [zde](https://softbot.ncodes.eu/game/).
 
 ## Informace ke stránce
 Stránka je responzivní, to v praxi znamená, že si ji můžete otevřít na jekémkoliv zařízení. Veškerá data, která jsou označena světle zlatou barvou, jsou ta data, na která můžete najet myší a zobrazí se Vám bližší popisek.
+
 ### Povinné údaje
 * Název akce - název akce, který může být dlouhý až 64 znaků.
 * Heslo pro editaci - heslo, kterým půjdou v budoucnu měnit informace o dané hře. Heslo je automaticky šifrováno způsobem SHA256 a s pomocí dvou saltů, je tedy v reálném čase nemožné heslo rozšifrovat zpět.
@@ -19,6 +20,7 @@ Stránka je responzivní, to v praxi znamená, že si ji můžete otevřít na j
 * Vstupné - vstupné, číselný údaj, který zadávejte v lokální měne. Tedy jestli se jedná o akci v české republice zadávejte korunu českou. Jedná-li se o slovenskou hru, zadejte částku v eurech.
 * Typ akce - typ akce, každá akce musí mít nějaký typ, ať se jedná o CQB, MilSim nebo klasickou plácko bitku.
 * Popis akce - popis akce, který může být dlouhý až 1024 znaků.
+
 ### Nepovinné údaje
 * URL na úvodní fotku - odkaz na profilovou fotku hry, která se bude zasílat na Discord jako profilový obrázek k dané hře. Odkaz může mít délku až 256 znaků.
 * Webová stránka - webová stránka, je-li dostupná, která může obsahovat až 256 znaků.
