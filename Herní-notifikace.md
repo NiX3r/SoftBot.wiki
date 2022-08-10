@@ -1,4 +1,4 @@
-Systém, který umožňuje vytvoření virtuálního kalendáře Airsoftových akcí. Virtuální kalendář je vždy přepočítáván ode dne počítání rok na zpět a dva roky dopředu. Jakékoliv úpravy ve hře, ať už přidání nebo úprava se nahrají do paměti bota až další den, kvůli zachování nízkému zatěžování databáze a všech třetích stran.
+Systém, který umožňuje vytvoření virtuálního kalendáře Airsoftových akcí. Virtuální kalendář je vždy přepočítáván ode dne počítání rok na zpět a dva roky dopředu. Všechny hry musí být potvrzeny členem admin týmu SoftBota, aby nedocházelo k zaspamování a vytváření nesmyslů. Jakékoliv úpravy ve hře, ať už přidání nebo úprava se nahrají do paměti bota až další den, kvůli zachování nízkému zatěžování databáze a všech třetích stran.
 
 # Vytváření her
 Založení hry lze přes stránku [zde](https://softbot.ncodes.eu/game/).
@@ -38,7 +38,7 @@ Příkaz, který zobrazí všechny hry k danému datu. Datum může jít rok naz
 Povolení k tomuto příkazu mají všichni uživatelé Discord serveru. Příkaz musí být vykonaný na serveru na kterém se nachází SoftBot.
 
 # Zobrazení všech her
-Příkaz, který zobrazí všechny hry - nikoliv virtuální kalendář, tedy každá hra tam je pouze jednou i v případě jejího opakování. Hry se zobrazují po stránkách při počtu 10 her na stránku.
+Příkaz, který zobrazí všechny hry - nikoliv virtuální kalendář, tedy každá hra tam je pouze jednou i v případě jejího opakování. Hry se zobrazují po stránkách při počtu 10 her na stránku. Jedná se o příkaz, jehož správná odpověď je [automatická odpověď](https://github.com/NiX3r/SoftBot/wiki/Automatizovan%C3%A9-odpov%C4%9Bdi-bota).
 
 ## Příklad příkazu
 ![image](https://user-images.githubusercontent.com/47360939/183634264-49967180-e36e-4ded-8b6b-9fd4f594e93b.png)
